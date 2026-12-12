@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Market — Onlayn do‘kon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="storePage">
+    <div class="topline">🚚 Oson xaridlar va qulay yetkazib berish — Market bilan!</div>
+    <header class="header">
+      <div class="wrap head-main">
+        <a class="brand" href="#home"><span class="brand-icon">M</span> market</a>
+        <button class="catalog" id="catalogBtn">☰ Katalog</button>
+        <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Mahsulotlarni qidiring..."><button type="submit">⌕</button></form>
+        <nav class="head-links">
+          <a href="#signup" class="signup-link">♙ <span>Sign up</span></a>
+          <a href="#favorites">♡ <span>Saralangan</span></a>
+          <a href="#cart">🛒 <span>Savat</span><b id="cartCount">0</b></a>
+        </nav>
+        <button class="mobile-menu" id="mobileMenu" aria-label="Menyuni ko‘rsatish">☰</button>
+      </div>
+      <div class="wrap category-nav">
+        <a href="#electronics">Elektronika</a><a href="#appliances">Maishiy texnika</a><a href="#shoes">Poyabzal</a><a href="#clothes">Kiyimlar</a><a href="#homegoods">Uy-ro‘zg‘or</a><a href="#beauty">Go‘zallik</a><a href="#kids">Bolalar</a><a href="#sport">Sport</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero wrap" id="home">
+        <div class="hero-text" data-aos="fade-right">
+          <span class="eyebrow">KATTA CHEGIRMALAR</span>
+          <h1>Har kuni yangi<br><em>xaridlar olami!</em></h1>
+          <p>Elektronikadan maishiy texnikagacha, poyabzaldan uy-ro‘zg‘or buyumlarigacha — barchasi bir joyda.</p>
+          <a class="main-btn" href="#catalog">Xarid qilish <b>→</b></a>
+        </div>
+        <div class="hero-visual" data-aos="zoom-in">
+          <div class="hero-orb"></div><div class="hero-icons">📱 🎧 👟</div>
+          <div class="sale-sticker">-50%<small>GACHA</small></div>
+          <div class="hero-note">✨ <b>Maxsus takliflar</b><small>Har kuni siz uchun</small></div>
+        </div>
+      </section>
+
+      <section class="wrap advantages" data-aos="fade-up">
+        <div><i>🚚</i><p><b>Tez yetkazib berish</b><small>Buyurtma eshigingizgacha</small></p></div>
+        <div><i>💳</i><p><b>Qulay to‘lov</b><small>Xavfsiz to‘lov usullari</small></p></div>
+        <div><i>🎁</i><p><b>Maxsus chegirmalar</b><small>Har kuni yangi takliflar</small></p></div>
+        <div><i>↩️</i><p><b>Oson qaytarish</b><small>Xarid yanada qulay</small></p></div>
+      </section>
+
+      <section class="wrap section" id="catalog">
+        <div class="section-title" data-aos="fade-up"><div><span class="eyebrow">BO‘LIMLAR</span><h2>Kategoriyalar</h2></div></div>
+        <div class="category-grid">
+          <a href="#electronics" class="category-tile lavender" data-aos="fade-up"><span>📱</span><b>Elektronika</b></a>
+          <a href="#appliances" class="category-tile peach" data-aos="fade-up" data-aos-delay="50"><span>🧺</span><b>Maishiy texnika</b></a>
+          <a href="#shoes" class="category-tile mint" data-aos="fade-up" data-aos-delay="100"><span>👟</span><b>Poyabzal</b></a>
+          <a href="#clothes" class="category-tile yellow" data-aos="fade-up" data-aos-delay="150"><span>👕</span><b>Kiyimlar</b></a>
+          <a href="#homegoods" class="category-tile pink" data-aos="fade-up" data-aos-delay="200"><span>🛋️</span><b>Uy-ro‘zg‘or</b></a>
+          <a href="#beauty" class="category-tile blue" data-aos="fade-up" data-aos-delay="250"><span>🧴</span><b>Go‘zallik</b></a>
+        </div>
+      </section>
+
+      <section class="wrap section product-section" id="electronics">
+        <div class="section-title" data-aos="fade-up"><div><span class="eyebrow">TEXNOLOGIYA</span><h2>Elektronika</h2></div><a href="#catalog">Barchasi →</a></div>
+        <div class="products">
+          <article class="product" data-name="Smartfon X12" data-aos="fade-up"><div class="product-pic p-lilac"><label>-15%</label><button class="heart">♡</button><span>📱</span></div><div class="product-body"><small>Smartfonlar</small><h3>Smartfon X12</h3><div class="rating">⭐ 4.9 <small>(128)</small></div><div class="price"><div><b>2 499 000 so‘m</b><del>2 950 000 so‘m</del></div><button class="add">+</button></div></div></article>
+          <article class="product" data-name="Simsiz quloqchin" data-aos="fade-up" data-aos-delay="60"><div class="product-pic p-blue"><label>-20%</label><button class="heart">♡</button><span>🎧</span></div><div class="product-body"><small>Audiotexnika</small><h3>Simsiz quloqchin</h3><div class="rating">⭐ 4.8 <small>(94)</small></div><div class="price"><div><b>159 000 so‘m</b><del>199 000 so‘m</del></div><button class="add">+</button></div></div></article>
+          <article class="product" data-name="Aqlli soat" data-aos="fade-up" data-aos-delay="120"><div class="product-pic p-green"><label>-10%</label><button class="heart">♡</button><span>⌚</span></div><div class="product-body"><small>Aksessuarlar</small><h3>Aqlli soat</h3><div class="rating">⭐ 4.7 <small>(72)</small></div><div class="price"><div><b>299 000 so‘m</b><del>335 000 so‘m</del></div><button class="add">+</button></div></div></article>
+          <article class="product" data-name="Noutbuk AirBook" data-aos="fade-up" data-aos-delay="180"><div class="product-pic p-peach"><label>-12%</label><button class="heart">♡</button><span>💻</span></div><div class="product-body"><small>Kompyuterlar</small><h3>Noutbuk AirBook</h3><div class="rating">⭐ 4.9 <small>(51)</small></div><div class="price"><div><b>6 890 000 so‘m</b><del>7 850 000 so‘m</del></div><button class="add">+</button></div></div></article>
+        </div>
+      </section>
+
+      <section class="wrap promo" data-aos="zoom-in"><div><span class="eyebrow">MAXSUS TAKLIF</span><h2>Uy uchun kerakli<br>texnikalar — chegirmada!</h2><p>O‘zingizga yoqqan mahsulotni tanlang.</p><a href="#appliances" class="white-btn">Ko‘rish →</a></div><span class="promo-art">🧹 🧺</span><b class="promo-off">-30%</b></section>
+
+      <section class="wrap section product-section" id="appliances">
+        <div class="section-title" data-aos="fade-up"><div><span class="eyebrow">UYINGIZ UCHUN</span><h2>Maishiy texnika</h2></div></div>
+        <div class="products">
+          <article class="product" data-name="Kir yuvish mashinasi" data-aos="fade-up"><div class="product-pic p-blue"><label>-18%</label><button class="heart">♡</button><span>🧺</span></div><div class="product-body"><small>Katta texnika</small><h3>Kir yuvish mashinasi</h3><div class="rating">⭐ 4.8 <small>(66)</small></div><div class="price"><div><b>3 799 000 so‘m</b><del>4 600 000 so‘m</del></div><button class="add">+</button></div></div></article>
+          <article class="product" data-name="Changyutgich" data-aos="fade-up" data-aos-delay="60"><div class="product-pic p-lilac"><label>-22%</label><button class="heart">♡</button><span>🧹</span></div><div class="product-body"><small>Tozalash</small><h3>Changyutgich</h3><div class="rating">⭐ 4.7 <small>(82)</small></div><div class="price"><div><b>899 000 so‘m</b><del>1 150 000 so‘m</del></div><button class="add">+</button></div></div></article>
+          <article class="product" data-name="Mikroto‘lqinli pech" data-aos="fade-up" data-aos-delay="120"><div class="product-pic p-peach"><label>-14%</label><button class="heart">♡</button><span>🍲</span></div><div class="product-body"><small>Oshxona texnikasi</small><h3>Mikroto‘lqinli pech</h3><div class="rating">⭐ 4.6 <small>(43)</small></div><div class="price"><div><b>1 090 000 so‘m</b><del>1 270 000 so‘m</del></div><button class="add">+</button></div></div></article>
+          <article class="product" data-name="Elektr choynak" data-aos="fade-up" data-aos-delay="180"><div class="product-pic p-green"><label>-17%</label><button class="heart">♡</button><span>🫖</span></div><div class="product-body"><small>Oshxona texnikasi</small><h3>Elektr choynak</h3><div class="rating">⭐ 4.8 <small>(91)</small></div><div class="price"><div><b>189 000 so‘m</b><del>229 000 so‘m</del></div><button class="add">+</button></div></div></article>
+        </div>
+      </section>
+
+      <section class="wrap section product-section" id="shoes">
+        <div class="section-title" data-aos="fade-up"><div><span class="eyebrow">QULAYLIK VA USLUB</span><h2>Poyabzallar</h2></div></div>
+        <div class="products">
+          <article class="product" data-name="Sport krossovka" data-aos="fade-up"><div class="product-pic p-peach"><label>-20%</label><button class="heart">♡</button><span>👟</span></div><div class="product-body"><small>Sport</small><h3>Sport krossovka</h3><div class="rating">⭐ 4.8 <small>(105)</small></div><div class="price"><div><b>329 000 so‘m</b><del>410 000 so‘m</del></div><button class="add">+</button></div></div></article>
+          <article class="product" data-name="Kundalik keda" data-aos="fade-up" data-aos-delay="60"><div class="product-pic p-blue"><label>-15%</label><button class="heart">♡</button><span>👞</span></div><div class="product-body"><small>Kundalik</small><h3>Kundalik keda</h3><div class="rating">⭐ 4.6 <small>(78)</small></div><div class="price"><div><b>249 000 so‘m</b><del>295 000 so‘m</del></div><button class="add">+</button></div></div></article>
+          <article class="product" data-name="Ayollar tuflisi" data-aos="fade-up" data-aos-delay="120"><div class="product-pic p-pink"><label>-12%</label><button class="heart">♡</button><span>👠</span></div><div class="product-body"><small>Ayollar poyabzali</small><h3>Ayollar tuflisi</h3><div class="rating">⭐ 4.7 <small>(39)</small></div><div class="price"><div><b>279 000 so‘m</b><del>319 000 so‘m</del></div><button class="add">+</button></div></div></article>
+          <article class="product" data-name="Qishki botinka" data-aos="fade-up" data-aos-delay="180"><div class="product-pic p-green"><label>-25%</label><button class="heart">♡</button><span>🥾</span></div><div class="product-body"><small>Qishki poyabzal</small><h3>Qishki botinka</h3><div class="rating">⭐ 4.9 <small>(62)</small></div><div class="price"><div><b>399 000 so‘m</b><del>530 000 so‘m</del></div><button class="add">+</button></div></div></article>
+        </div>
+      </section>
+
+      <section class="wrap section extra-sections">
+        <div class="section-title" data-aos="fade-up"><div><span class="eyebrow">YANA KO‘PROQ</span><h2>Boshqa mahsulotlar</h2></div></div>
+        <div class="extra-grid">
+          <a id="clothes" href="#catalog" data-aos="fade-up"><span>👕</span><b>Kiyimlar</b><small>Futbolka, shim, kurtka</small></a>
+          <a id="homegoods" href="#catalog" data-aos="fade-up" data-aos-delay="60"><span>🛋️</span><b>Uy-ro‘zg‘or</b><small>Mebel va uy jihozlari</small></a>
+          <a id="beauty" href="#catalog" data-aos="fade-up" data-aos-delay="120"><span>🧴</span><b>Go‘zallik</b><small>Parvarish mahsulotlari</small></a>
+          <a id="kids" href="#catalog" data-aos="fade-up" data-aos-delay="180"><span>🧸</span><b>Bolalar uchun</b><small>O‘yinchoq va buyumlar</small></a>
+          <a id="sport" href="#catalog" data-aos="fade-up" data-aos-delay="240"><span>⚽</span><b>Sport</b><small>Sport anjomlari</small></a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><div class="wrap footer-inner"><div><a class="brand footer-brand" href="#home"><span class="brand-icon">M</span> market</a><p>Qulay va ishonchli onlayn xaridlar platformasi.</p></div><div><b>Market</b><a href="#home">Bosh sahifa</a><a href="#catalog">Kategoriyalar</a><a href="#electronics">Mahsulotlar</a></div><div><b>Yordam</b><a href="#footer">Yetkazib berish</a><a href="#footer">To‘lov</a><a href="#footer">Aloqa</a></div><div><b>Aloqa</b><p>+998 90 123 45 67</p><p>support@market.uz</p></div></div><div class="wrap copyright">© <span id="year"></span> Market. Barcha huquqlar himoyalangan.</div></footer>
+    <button class="back-top" id="backTop" aria-label="Yuqoriga">↑</button>
+  </div>
+
+  <section class="signup-page" id="signupPage" hidden>
+    <div class="signup-top"><a class="brand" href="#home"><span class="brand-icon">M</span> market</a><a href="#home" class="back-store">← Do‘konga qaytish</a></div>
+    <div class="signup-layout">
+      <div class="signup-art" data-aos="fade-right"><span class="signup-big">🛍️</span><h2>Market olamiga<br><em>xush kelibsiz!</em></h2><p>Ro‘yxatdan o‘ting va qulay xaridlarni boshlang.</p><div class="signup-deco">✨ 🎁 📦</div></div>
+      <div class="signup-card" data-aos="fade-left">
+        <span class="eyebrow">YANGI HISOB</span><h1>Sign up</h1><p class="signup-sub">Hisob yaratish uchun ma’lumotlaringizni kiriting.</p>
+        <form id="signupForm">
+          <label>Ismingiz<input type="text" name="name" placeholder="Ismingizni kiriting" required minlength="2"></label>
+          <label>Email manzil<input type="email" name="email" placeholder="example@gmail.com" required></label>
+          <label>Telefon raqam<input type="tel" name="phone" placeholder="+998 90 123 45 67" required></label>
+          <label>Parol<input type="password" name="password" placeholder="Kamida 6 ta belgi" required minlength="6"></label>
+          <label class="terms"><input type="checkbox" required> Foydalanish shartlariga roziman</label>
+          <button class="main-btn signup-submit" type="submit">Hisob yaratish <b>→</b></button>
+        </form>
+        <p class="signin-note">Hisobingiz bormi? <a href="#home">Do‘konga qaytish</a></p>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
